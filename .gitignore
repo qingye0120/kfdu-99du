@@ -13,3 +13,7 @@ tools/tmp/
 Thumbs.db
 .DS_Store
 *.log
+
+# ²¿Êğ²úÎï
+dist/
+*.zip
