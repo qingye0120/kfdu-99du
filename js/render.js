@@ -307,8 +307,11 @@
     var G = window.GALLERY;
     if (!G || !G.length) { root.innerHTML = ''; return; }
 
+    var limit = parseInt(root.getAttribute('data-limit'), 10);
+    var shown = (limit > 0) ? G.slice(0, limit) : G;
+
     var html = '<div class="gallery">';
-    G.forEach(function (item, i) {
+    shown.forEach(function (item, i) {
       html += '<button type="button" class="gallery__item" data-i="' + i + '" aria-label="' + esc(item.alt) + '">' +
               '<img src="' + esc(item.src) + '" alt="' + esc(item.alt) + '" loading="lazy">' +
               '</button>';
@@ -333,10 +336,10 @@
     var cur = 0;
 
     function show(i) {
-      cur = (i + G.length) % G.length;
-      imgEl.src = G[cur].src;
-      imgEl.alt = G[cur].alt;
-      countEl.textContent = (cur + 1) + ' / ' + G.length;
+      cur = (i + shown.length) % shown.length;
+      imgEl.src = shown[cur].src;
+      imgEl.alt = shown[cur].alt;
+      countEl.textContent = (cur + 1) + ' / ' + shown.length;
       overlay.hidden = false;
       document.body.style.overflow = 'hidden';
     }
