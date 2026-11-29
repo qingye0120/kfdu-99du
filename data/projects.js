@@ -100,6 +100,21 @@ window.PROJECTS = [
     source: "https://qiye.eastday.com/n35/n86/20260825/6003fe852df249a0b5e186987d6b54ba.html"
   },
   {
+    id: "s2025-chuangxin",
+    title: "2025 中国国际大学生创新大赛 · 河南赛区三等奖",
+    year: 2025,
+    gen: "全校",
+    category: "比赛",
+    tags: ["创新大赛", "互联网+", "职教赛道", "三等奖"],
+    cover: "",
+    summary: "中国国际大学生创新大赛（原「互联网+」）河南赛区职教赛道，智能制造学院团队获三等奖（学校层面）。",
+    tech: "",
+    reflection: "",
+    award: "河南省赛区三等奖",
+    scope: "school",
+    source: "http://mp.weixin.qq.com/s?__biz=Mzg3NDYwNzExOQ==&mid=2247485730&idx=1&sn=d10659ea2e0faecb11fb7f1e429fa5f1"
+  },
+  {
     id: "s2022-denghui",
     title: "校友邓辉 · 全国五一劳动奖章",
     year: 2022,
