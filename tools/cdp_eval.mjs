@@ -26,6 +26,8 @@ async function main() {
 
   await send('Page.enable');
   await send('Runtime.enable');
+  await send('Network.enable');
+  await send('Network.setCacheDisabled', { cacheDisabled: true });
   await send('Page.navigate', { url: urls });
   await sleep(6000);
   const res = await send('Runtime.evaluate', { expression: expr, returnByValue: true });
