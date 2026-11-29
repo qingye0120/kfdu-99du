@@ -459,6 +459,9 @@
 @media (max-width: 900px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
 
+/* 首页九宫格（3 列 × 3 行 = 9 张） */
+.gallery.gallery--c3 { grid-template-columns: repeat(3, 1fr); }
+
 /* 灯箱 */
 .lightbox {
   position: fixed;

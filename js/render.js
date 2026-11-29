@@ -310,7 +310,7 @@
     var limit = parseInt(root.getAttribute('data-limit'), 10);
     var shown = (limit > 0) ? G.slice(0, limit) : G;
 
-    var html = '<div class="gallery">';
+    var html = '<div class="gallery' + (root.getAttribute('data-cols') ? ' gallery--c' + root.getAttribute('data-cols') : '') + '">';
     shown.forEach(function (item, i) {
       html += '<button type="button" class="gallery__item" data-i="' + i + '" aria-label="' + esc(item.alt) + '">' +
               '<img src="' + esc(item.src) + '" alt="' + esc(item.alt) + '" loading="lazy">' +
