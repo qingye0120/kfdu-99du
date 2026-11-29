@@ -555,3 +555,41 @@
   letter-spacing: 0.14em;
   color: var(--text-faint);
 }
+
+/* ---------- 联系与加入方式 ---------- */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.contact-card {
+  padding: 26px 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--panel);
+  -webkit-backdrop-filter: blur(12px);
+          backdrop-filter: blur(12px);
+}
+.contact-card__label {
+  margin-bottom: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.contact-card__value { font-size: 16px; line-height: 1.5; }
+.contact-card__note { margin-top: 8px; font-size: 13px; color: var(--text-dim); }
+.contact-card__qr {
+  margin-top: 14px;
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  background: #fff;
+  padding: 6px;
+}
+@media (max-width: 760px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-card__qr { width: 130px; height: 130px; }
+}

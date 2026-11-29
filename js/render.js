@@ -365,6 +365,39 @@
   }
 
   /* ============================================================
+     渲染：联系与加入方式
+     ============================================================ */
+  function renderContact(root) {
+    var C = window.CONTACT;
+    if (!C) return;
+
+    var html = '<div class="contact-grid">';
+
+    html += '<article class="contact-card">' +
+            '<p class="contact-card__label">Location</p>' +
+            '<h3 class="contact-card__value">' + esc(C.address || '（待填）') + '</h3>' +
+            (C.mapNote ? '<p class="contact-card__note">' + esc(C.mapNote) + '</p>' : '') +
+            '</article>';
+
+    html += '<article class="contact-card">' +
+            '<p class="contact-card__label">Scan</p>' +
+            '<h3 class="contact-card__value">扫码访问本网站</h3>' +
+            (C.siteQr ? '<img class="contact-card__qr" src="' + esc(C.siteQr) + '" alt="网站二维码" loading="lazy">' : '') +
+            '</article>';
+
+    var group = C.wechatGroup || C.qqGroup || '（招新季公布）';
+    html += '<article class="contact-card">' +
+            '<p class="contact-card__label">Join</p>' +
+            '<h3 class="contact-card__value">' + esc(group) + '</h3>' +
+            (C.wechatQr ? '<img class="contact-card__qr" src="' + esc(C.wechatQr) + '" alt="群二维码" loading="lazy">' : '') +
+            '</article>';
+
+    html += '</div>';
+    if (C.note) html += '<p class="list-intro" style="margin-top:18px">' + esc(C.note) + '</p>';
+    root.innerHTML = html;
+  }
+
+  /* ============================================================
      自动分发（支持一页多个 data-render 容器）
      ============================================================ */
   var RENDERERS = {
@@ -372,7 +405,8 @@
     projects: renderProjects,
     notes: renderNotes,
     letters: renderLetters,
-    gallery: renderGallery
+    gallery: renderGallery,
+    contact: renderContact
   };
 
   function boot() {
