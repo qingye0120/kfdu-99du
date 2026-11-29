@@ -301,13 +301,75 @@
   }
 
   /* ============================================================
+     渲染：成果展示画廊（3D 打印照片）
+     ============================================================ */
+  function renderGallery(root) {
+    var G = window.GALLERY;
+    if (!G || !G.length) { root.innerHTML = ''; return; }
+
+    var html = '<div class="gallery">';
+    G.forEach(function (item, i) {
+      html += '<button type="button" class="gallery__item" data-i="' + i + '" aria-label="' + esc(item.alt) + '">' +
+              '<img src="' + esc(item.src) + '" alt="' + esc(item.alt) + '" loading="lazy">' +
+              '</button>';
+    });
+    html += '</div>';
+    root.innerHTML = html;
+
+    /* 灯箱 */
+    var overlay = document.createElement('div');
+    overlay.className = 'lightbox';
+    overlay.hidden = true;
+    overlay.innerHTML =
+      '<button class="lightbox__close" type="button" aria-label="关闭">×</button>' +
+      '<button class="lightbox__prev" type="button" aria-label="上一张">‹</button>' +
+      '<img class="lightbox__img" alt="">' +
+      '<button class="lightbox__next" type="button" aria-label="下一张">›</button>' +
+      '<div class="lightbox__count mono"></div>';
+    document.body.appendChild(overlay);
+
+    var imgEl = overlay.querySelector('.lightbox__img');
+    var countEl = overlay.querySelector('.lightbox__count');
+    var cur = 0;
+
+    function show(i) {
+      cur = (i + G.length) % G.length;
+      imgEl.src = G[cur].src;
+      imgEl.alt = G[cur].alt;
+      countEl.textContent = (cur + 1) + ' / ' + G.length;
+      overlay.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+    function hide() {
+      overlay.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    root.addEventListener('click', function (e) {
+      var btn = e.target.closest('.gallery__item');
+      if (btn) show(parseInt(btn.getAttribute('data-i'), 10));
+    });
+    overlay.querySelector('.lightbox__close').addEventListener('click', hide);
+    overlay.querySelector('.lightbox__prev').addEventListener('click', function () { show(cur - 1); });
+    overlay.querySelector('.lightbox__next').addEventListener('click', function () { show(cur + 1); });
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) hide(); });
+    document.addEventListener('keydown', function (e) {
+      if (overlay.hidden) return;
+      if (e.key === 'Escape') hide();
+      if (e.key === 'ArrowLeft') show(cur - 1);
+      if (e.key === 'ArrowRight') show(cur + 1);
+    });
+  }
+
+  /* ============================================================
      自动分发（支持一页多个 data-render 容器）
      ============================================================ */
   var RENDERERS = {
     members: renderMembers,
     projects: renderProjects,
     notes: renderNotes,
-    letters: renderLetters
+    letters: renderLetters,
+    gallery: renderGallery
   };
 
   function boot() {
