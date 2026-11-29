@@ -3,7 +3,7 @@ cd /d "%~dp0"
 echo.
 echo   99du Makerspace - push to GitHub Pages
 echo   --------------------------------------
-echo   Pushing the full site to:  github.com/<you>/kfdu-99du
+echo   Pushing the full site to your repo:  kfdu-99du
 echo   (the placeholder README on GitHub will be overwritten - safe)
 echo.
 set /p GHUSER=Your GitHub username: 
