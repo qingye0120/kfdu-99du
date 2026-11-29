@@ -126,7 +126,7 @@ window.PROJECTS = [
     tech: "",
     reflection: "",
     award: "全国五一劳动奖章",
-    scope: "school",
+    scope: "studio",
     source: "https://www.sohu.com/a/542730830_460828"
   },
 
