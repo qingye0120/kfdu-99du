@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# 部署后把下面这行换成你的真实域名，然后删掉本注释
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://qingye0120.github.io/kfdu-99du/sitemap.xml
