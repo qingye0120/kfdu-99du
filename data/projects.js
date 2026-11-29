@@ -42,7 +42,7 @@ window.PROJECTS = [
     gen: "在校",
     category: "比赛",
     tags: ["工业设计", "小家电", "省赛"],
-    cover: "",
+    cover: "assets/photos/gongyesheji-2026.jpg",
     summary: "第五届全国工业设计职业技能大赛河南省选拔赛，小型家用电器制造工赛项（学生组）第六名。",
     tech: "工业设计 / 小家电",
     reflection: "（复盘待补）",
