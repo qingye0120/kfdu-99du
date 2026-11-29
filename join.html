@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070e">
+  <title>加入我们 · 99度创客空间</title>
+  <meta name="description" content="加入开封大学 99度创客空间：招新说明、往届招新题，以及怎么找到我们。">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3E99%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/listings.css">
+
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+
+<body>
+
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-scan" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="99度创客空间 首页">
+        <span class="brand__mark">99°</span>
+        <span class="brand__text">
+          <b>创客空间</b>
+          <i>Kaifeng Univ.</i>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="主导航">
+        <a href="about.html">关于</a>
+        <a href="members.html">历届</a>
+        <a href="projects.html">作品</a>
+        <a href="archive.html">档案</a>
+        <a href="join.html">加入</a>
+        <a class="nav__inner-link" href="inner.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="10" width="16" height="10" rx="2"></rect>
+            <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+          </svg>
+          内部区
+        </a>
+      </nav>
+
+      <button class="nav__toggle" type="button" aria-label="打开菜单" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="section-head__kicker">Join Us</p>
+        <h1 class="page-head__title">加入我们</h1>
+        <p class="page-head__desc">我们不要求你已经会什么。要求你愿意动手，并且能坚持到把东西做完。</p>
+      </div>
+    </section>
+
+    <!-- 我们招什么样的人 -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="pillars">
+          <article class="card">
+            <span class="card__index" aria-hidden="true">01</span>
+            <h3 class="card__title">零基础也可以</h3>
+            <p class="card__text">进来之后有负责人带、有大一课讲。你不会的，正是我们要教你的；你带来的只有「想做」就够了。</p>
+          </article>
+          <article class="card">
+            <span class="card__index" aria-hidden="true">02</span>
+            <h3 class="card__title">愿意动手</h3>
+            <p class="card__text">我们靠作品说话：3D 打印、机器人、工业设计、软件应用……每件东西都是亲手做出来的。</p>
+          </article>
+          <article class="card">
+            <span class="card__index" aria-hidden="true">03</span>
+            <h3 class="card__title">能坚持做完</h3>
+            <p class="card__text">比赛从选题熬到答辩，最难的从来不是技术，是别半途而废。我们停在 99，最后那一度靠你自己烧开。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 怎么加入 -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 class="cta-band__title">怎么找到我们</h2>
+            <p class="cta-band__text">
+              招新群每年更新重建，最新群号在每年招新季公布（关注校内招新摆点与通知）。
+              工作室暂无独立公众号与邮箱——想进来，就在招新季来找我们，当面聊最快。
+            </p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="archive.html">看看往届招新题</a>
+            <a class="btn btn--ghost" href="members.html">看看历届与给下一届的信</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark">99°</span>
+            <span class="brand__text">
+              <b>创客空间</b>
+              <i>Kaifeng Univ.</i>
+            </span>
+          </a>
+          <p>开封大学 99度创客空间。<br>差一度，就沸腾。</p>
+        </div>
+
+        <div class="footer__col">
+          <h4>站内</h4>
+          <ul>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="members.html">历届</a></li>
+            <li><a href="projects.html">作品库</a></li>
+            <li><a href="archive.html">传承档案</a></li>
+            <li><a href="join.html">加入我们</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>内部</h4>
+          <ul>
+            <li><a href="inner.html">负责人专区</a></li>
+            <li><a href="inner.html">交接说明</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>说明</h4>
+          <ul>
+            <li><a href="about.html">本站怎么维护</a></li>
+            <li><a href="about.html">内容更新记录</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__base">
+        <span>© 2009–<span data-year>2026</span> 99度创客空间 · 开封大学</span>
+        <span class="mono">NO TRACKING · NO COOKIES · STATIC SITE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/site.js"></script>
+  <script src="js/bg.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

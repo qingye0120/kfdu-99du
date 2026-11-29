@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070e">
+  <title>关于我们 · 99度创客空间</title>
+  <meta name="description" content="开封大学 99度创客空间：2009 年创立的大学生科技创新实践平台，隶属创新创业学院。差一度，就沸腾。">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3E99%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/listings.css">
+
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+
+<body>
+
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-scan" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="99度创客空间 首页">
+        <span class="brand__mark">99°</span>
+        <span class="brand__text">
+          <b>创客空间</b>
+          <i>Kaifeng Univ.</i>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="主导航">
+        <a href="about.html">关于</a>
+        <a href="members.html">历届</a>
+        <a href="projects.html">作品</a>
+        <a href="archive.html">档案</a>
+        <a href="join.html">加入</a>
+        <a class="nav__inner-link" href="inner.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="10" width="16" height="10" rx="2"></rect>
+            <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+          </svg>
+          内部区
+        </a>
+      </nav>
+
+      <button class="nav__toggle" type="button" aria-label="打开菜单" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="section-head__kicker">About the Space</p>
+        <h1 class="page-head__title">关于我们</h1>
+        <p class="page-head__desc">一个从 2009 年做到现在的学生工作室，靠的不是某个人，是一届接一届。</p>
+      </div>
+    </section>
+
+    <!-- 我们是谁 -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-head__kicker">Who We Are</p>
+          <h2 class="section-head__title">我们是谁</h2>
+        </div>
+        <div class="card" style="max-width:820px">
+          <p class="card__text" style="font-size:15.5px;line-height:2">
+            99度创客空间是开封大学的大学生科技创新实践平台，2009 年创立，隶属创新创业学院的众创空间。
+            我们带新生备赛、给大一讲课，也把每一届踩过的坑写下来。学校里的 3D 打印、智能机器人、
+            工业设计这些前沿技术，我们都有人在做；今年（2026）工作室成员还拿下了工业设计职业技能大赛的
+            省第一与全国三等奖。
+          </p>
+          <p class="card__text" style="font-size:15.5px;line-height:2;margin-top:14px">
+            我们给自己的定位就一句话：<b style="color:var(--text)">把刚进校的新生，带到「能自己做出作品、能上台把作品讲明白」的程度。</b>
+            剩下的，交给他们自己烧开。
+          </p>
+        </div>
+
+        <blockquote class="generation__note" style="margin-top:22px;max-width:820px">
+          「3D 打印机低声嗡鸣，激光雕刻机在木板上刻下精细的纹路。这里没有『不可能』，只有『再试试』——
+          创意在这里被加热到 99 度，只差最后 1 度的坚持，就能沸腾。」
+          <span class="mono" style="display:block;margin-top:10px;font-size:11px;letter-spacing:0.08em;color:var(--text-faint)">—— 开封大学官方公众号 · 2025</span>
+        </blockquote>
+
+        <p class="list-intro" style="max-width:820px;margin-top:14px">
+          我们的空间在 17 号楼五楼（创新创业学院）：3D 打印机、激光雕刻机、专利展厅、团队协同办公室、众创空间。
+        </p>
+      </div>
+    </section>
+
+    <!-- 沿革 -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-head__kicker">Timeline</p>
+          <h2 class="section-head__title">沿革</h2>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-item__year mono">2009</div>
+          <div class="timeline-item__body">
+            <h3>梦想工作室</h3>
+            <p>以「开封大学梦想工作室」之名创立。这个名字用了两年，是今天一切的起点。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-item__year mono">2011</div>
+          <div class="timeline-item__body">
+            <h3>更名 99度创客空间</h3>
+            <p>改用现在的名字——差一度，就沸腾。往后每一年，都有人在这里把那一度点着。</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-item__year mono">2026</div>
+          <div class="timeline-item__body">
+            <h3>25 级 · 在校</h3>
+            <p>9 位负责人带着新一届备赛、讲课；王泽崇、李撒民在工业设计职业技能大赛拿下省第一、全国三等奖与省第六。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 荣誉 -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-head__kicker">Honors</p>
+          <h2 class="section-head__title">我们拿到的认可</h2>
+        </div>
+        <div class="pillars">
+          <article class="card">
+            <span class="card__index" aria-hidden="true">01</span>
+            <h3 class="card__title">省级技能大师工作室</h3>
+            <p class="card__text">99℃创客空间获批的省级称号之一。</p>
+          </article>
+          <article class="card">
+            <span class="card__index" aria-hidden="true">02</span>
+            <h3 class="card__title">开封市技能大师工作室</h3>
+            <p class="card__text">市级技能大师工作室。</p>
+          </article>
+          <article class="card">
+            <span class="card__index" aria-hidden="true">03</span>
+            <h3 class="card__title">开封市重点实验室</h3>
+            <p class="card__text">市级重点实验室。</p>
+          </article>
+          <article class="card">
+            <span class="card__index" aria-hidden="true">04</span>
+            <h3 class="card__title">劳模工匠创新工作室</h3>
+            <p class="card__text">开封市劳模工匠（技能人才）创新工作室。</p>
+          </article>
+          <article class="card">
+            <span class="card__index" aria-hidden="true">05</span>
+            <h3 class="card__title">开封市科技创新团队</h3>
+            <p class="card__text">工作室团队获批的市级创新团队。</p>
+          </article>
+        </div>
+        <p class="list-intro" style="margin-top:20px">据学校 2026 年报道；供招新与传承时说明实力用。</p>
+      </div>
+    </section>
+
+    <!-- 品牌母题 -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 class="cta-band__title">为什么叫「99 度」</h2>
+            <p class="cta-band__text" style="font-size:15px;line-height:2">
+              水要烧到 100 度才会开。我们叫 99 度，是刻意停在沸点前那一度——
+              最难的、也最有成就感的那一下，留给每一届自己点上。
+              这个网站也一样：不是给外人看的展台，是留给下一届的一份底稿。
+            </p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="members.html">看给下一届的信</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark">99°</span>
+            <span class="brand__text">
+              <b>创客空间</b>
+              <i>Kaifeng Univ.</i>
+            </span>
+          </a>
+          <p>开封大学 99度创客空间。<br>差一度，就沸腾。</p>
+        </div>
+
+        <div class="footer__col">
+          <h4>站内</h4>
+          <ul>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="members.html">历届</a></li>
+            <li><a href="projects.html">作品库</a></li>
+            <li><a href="archive.html">传承档案</a></li>
+            <li><a href="join.html">加入我们</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>内部</h4>
+          <ul>
+            <li><a href="inner.html">负责人专区</a></li>
+            <li><a href="inner.html">交接说明</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>说明</h4>
+          <ul>
+            <li><a href="about.html">本站怎么维护</a></li>
+            <li><a href="about.html">内容更新记录</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__base">
+        <span>© 2009–<span data-year>2026</span> 99度创客空间 · 开封大学</span>
+        <span class="mono">NO TRACKING · NO COOKIES · STATIC SITE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/site.js"></script>
+  <script src="js/bg.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
